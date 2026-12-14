@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 — 2026-12-15
+
+- Converted regular rivers to Frozen River.
+- Converted shallow ocean variants to Frozen Ocean.
+- Converted deep ocean variants to Deep Frozen Ocean.
+- Kept Nether and End generation unchanged.
+- Preserved configurable snowfall and optional Farmer's Delight Refabricated integration.
+
 ## 1.3.0 — 2026-12-15
 
 - Added `config/eternalwinter.json` with the `snow_frequency_multiplier` setting.

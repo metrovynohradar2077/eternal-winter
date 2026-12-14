@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "Eternal Winter",
   "icon": "assets/eternalwinter/icon.png",
-  "description": "Зимние биомы и настраиваемая частота ванильного снега. При наличии Farmer's Delight добавляет генерацию его природных растений. Незер и Энд не изменяются.",
+  "description": "Заснеженная суша, замёрзшие океаны и реки, настраиваемая частота ванильного снега и необязательная генерация растений Farmer's Delight. Незер и Энд не изменяются.",
   "authors": [
     "Eternal Winter contributors"
   ],

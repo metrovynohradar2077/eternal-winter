@@ -1,13 +1,14 @@
 # Eternal Winter
 
-Eternal Winter is a Fabric world-generation mod for Minecraft 1.21.1. It turns Overworld land into Snowy Plains, preserves oceans and rivers, and leaves the Nether and End untouched. Clear-weather intervals can be shortened to make vanilla snowfall more frequent.
+Eternal Winter is a Fabric world-generation mod for Minecraft 1.21.1. It turns Overworld land into Snowy Plains, freezes oceans and rivers, and leaves the Nether and End untouched. Clear-weather intervals can be shortened to make vanilla snowfall more frequent.
 
 Farmer's Delight Refabricated is supported as an **optional** integration, not a required dependency.
 
 ## Features
 
 - Replaces Overworld land biome choices with `minecraft:snowy_plains`.
-- Preserves vanilla ocean and river biomes.
+- Converts regular rivers to Frozen River.
+- Converts shallow ocean variants to Frozen Ocean and deep variants to Deep Frozen Ocean.
 - Does not modify Nether or End generation.
 - Makes snow more frequent with a configurable multiplier while respecting the `doWeatherCycle` game rule.
 - Supports fractional weather multipliers.
@@ -32,7 +33,7 @@ The mod can run on clients and dedicated servers. Other mods that substantially 
 
 1. Install Fabric Loader for Minecraft 1.21.1 and Java 21 or newer.
 2. Install Fabric API.
-3. Place `EternalWinter-1.3.0.jar` in the `mods` directory.
+3. Place `EternalWinter-1.4.0.jar` in the `mods` directory.
 4. Optionally install Farmer's Delight Refabricated to enable its winter plant generation.
 5. Create a new world for the full world-generation changes. In existing worlds, newly generated terrain is affected; already generated chunks are not rebuilt.
 

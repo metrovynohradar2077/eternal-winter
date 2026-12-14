@@ -6,7 +6,7 @@ This file contains ready-to-use listing information. The project has not been pu
 
 - **Name:** Eternal Winter
 - **Slug:** eternal-winter
-- **Summary:** Turn Overworld land into Snowy Plains, preserve oceans and rivers, configure snowfall frequency, and optionally generate Farmer's Delight plants.
+- **Summary:** Turn Overworld land into Snowy Plains, freeze oceans and rivers, configure snowfall frequency, and optionally generate Farmer's Delight plants.
 - **Categories:** World Generation, Utility, Adventure
 - **Additional environments:** Client and dedicated server supported
 - **License:** MIT
@@ -23,7 +23,8 @@ Eternal Winter transforms the Overworld into a frozen landscape while keeping th
 ### A winter world
 
 - Overworld land biome choices become Snowy Plains.
-- Vanilla oceans and rivers are preserved.
+- Regular rivers become Frozen River.
+- Shallow ocean variants become Frozen Ocean; deep variants become Deep Frozen Ocean.
 - The Nether and End are not modified.
 - Existing chunks are not rebuilt; use a new world for the complete experience.
 
@@ -63,17 +64,17 @@ Mods that substantially replace Overworld biome generation or weather behavior m
 
 ## Version upload fields
 
-- **Version number:** 1.3.0
-- **Version title:** Eternal Winter 1.3.0 for Minecraft 1.21.1
+- **Version number:** 1.4.0
+- **Version title:** Eternal Winter 1.4.0 for Minecraft 1.21.1
 - **Release channel:** Release
 - **Game version:** 1.21.1
 - **Loader:** Fabric
-- **File:** `EternalWinter-1.3.0.jar`
+- **File:** `EternalWinter-1.4.0.jar`
 - **Featured version:** Yes, until a newer release is available
 
 ### Changelog
 
-- Added the `snow_frequency_multiplier` configuration option.
-- Added fractional weather multipliers and safe handling of invalid configuration.
-- Preserved optional Farmer's Delight Refabricated support.
-- Kept oceans, rivers, the Nether, and the End unchanged.
+- Converted regular rivers to Frozen River.
+- Converted shallow ocean variants to Frozen Ocean and deep variants to Deep Frozen Ocean.
+- Kept Nether and End generation unchanged.
+- Preserved configurable snowfall and optional Farmer's Delight Refabricated support.
