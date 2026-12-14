@@ -20,6 +20,7 @@ test-server*.log
 tools/test_*.py
 tools/scan_generated_plants.py
 tools/github_git_auth.py
+tools/github_release.py
 tools/download_vanilla.py
 tools/inspect_farmers_delight.py
 tools/*.javap.txt
