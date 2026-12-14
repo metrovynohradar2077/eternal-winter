@@ -1,0 +1,33 @@
+# Gradle and build output
+.gradle/
+.gradle-home/
+build/
+out/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Local dependencies, generated worlds, and test servers
+.cache/
+run/
+test-server/
+test-server-*/
+test-server*.log
+
+# Local test utilities and diagnostics
+tools/test_*.py
+tools/scan_generated_plants.py
+tools/github_git_auth.py
+tools/download_vanilla.py
+tools/inspect_farmers_delight.py
+tools/*.javap.txt
+tools/*.log
+
+# Local release artifacts (distribute through releases, not source control)
+/EternalWinter-*.jar
+
+# Operating system files
+.DS_Store
+Thumbs.db
